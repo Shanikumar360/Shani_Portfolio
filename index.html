@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shani Kumar | CS Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>YN<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#certifications" class="nav-link">Certs</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-greeting">Hello, I'm</div>
+            <h1 class="hero-title">
+                <span class="typing-text"></span><span class="cursor">|</span>
+            </h1>
+            <p class="hero-subtitle">Computer Science Engineering Student</p>
+            <p class="hero-description">
+                Passionate about building scalable applications, solving complex problems, 
+                and turning ideas into reality through code.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://github.com/Shanikumar360" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/shani-7feb/" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="https://instagram.com/YOUR_INSTAGRAM" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                <a href="https://leetcode.com/u/Shani_kumar18/" class="social-link"><i class="fab fa-terminal"></i></a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Who I Am</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="shani.png" alt="Profile Photo">
+                        <div class="image-border"></div>
+                    </div>
+                    <!-- <div class="experience-badge">
+                        <span class="exp-number">3+</span>
+                        <span class="exp-text">Years<br>Experience</span>
+                    </div> -->
+                </div>
+                <div class="about-text">
+                    <h3>I'm a <span class="highlight">Computer Science</span> student passionate about technology</h3>
+                    <p>
+                        Currently pursuing my B.Tech in Computer Science & Engineering. I specialize in 
+                        full-stack development, competitive programming, and machine learning. I love 
+                        tackling challenging problems and building products that make a difference.
+                    </p>
+                    <p>
+                        When I'm not coding, you'll find me participating in hackathons, contributing to 
+                        open-source projects, or exploring new technologies. I believe in writing clean, 
+                        efficient code and creating intuitive user experiences.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="300">0</span>
+                            <span class="stat-label">Problems Solved</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="10">0</span>
+                            <span class="stat-label">Certifications</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="2">0</span>
+                            <span class="stat-label">Hackathons</span>
+                        </div>
+                    </div>
+                    <a href="shani_resume.pdf" class="btn btn-primary">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Skills</span>
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Languages</h3>
+                    <div class="skill-tags">
+                        <span class="tag">C/C++</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Java</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="tag">React.js</span>
+                        <span class="tag">Next.js</span>
+                        <span class="tag">HTML5/CSS3</span>
+                        <span class="tag">Tailwind CSS</span>
+                        
+                    </div>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Express.js</span>
+                        <span class="tag">REST APIs</span>
+                        <span class="tag">GraphQL</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Database</h3>
+                    <div class="skill-tags">
+                        <span class="tag">MongoDB</span>                        
+                        <span class="tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI/ML</h3>
+                    <div class="skill-tags">
+                        <!-- <span class="tag">TensorFlow</span> -->
+                        <!-- <span class="tag">PyTorch</span> -->
+                        <!-- <span class="tag">Scikit-learn</span> -->
+                        <span class="tag">Pandas</span>
+                        <span class="tag">NumPy</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-tilt>
+                    <div class="skill-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Tools</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Git & GitHub</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">AWS</span>
+                        <span class="tag">Linux</span>
+                        <span class="tag">VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Education</span>
+                <h2 class="section-title">Academic Journey</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - 2027</div>
+                        <h3>B.Tech in Computer Science & Engineering</h3>
+                        <h4>GLA university , Mathura</h4>
+                        <p>CGPA: 7.11/10</p>
+                        <div class="timeline-tags">
+                            <span>Data Structures</span>
+                            <span>Algorithms</span>
+                            <span>OS</span>
+                            <span>DBMS</span>
+                            <span>Networks</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2020 - 2022</div>
+                        <h3>Senior Secondary (12th Grade)</h3>
+                        <h4>Your School Name</h4>
+                        <p>Percentage: 92%</p>
+                        <div class="timeline-tags">
+                            <span>Physics</span>
+                            <span>Chemistry</span>
+                            <span>Mathematics</span>
+                            <span>Computer Science</span>
+                        </div>
+                    </div>
+                </div> -->
+                <!-- <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2018 - 2020</div>
+                        <h3>Secondary (10th Grade)</h3>
+                        <h4>Your School Name</h4>
+                        <p>Percentage: 95%</p>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Dev</button>
+                <button class="filter-btn" data-filter="ml">ML/AI</button>
+                <button class="filter-btn" data-filter="app">App Dev</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="Project 1">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-stack e-commerce application with payment integration, admin dashboard, and real-time inventory management.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                            <span>Stripe</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="project-card" data-category="ml">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&h=400&fit=crop" alt="Project 2">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div> -->
+                    <!-- <div class="project-info">
+                        <h3>Sentiment Analysis Tool</h3>
+                        <p>ML-powered sentiment analysis using NLP techniques to analyze social media data and generate insights.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>NLP</span>
+                            <span>Flask</span>
+                        </div>
+                    </div> -->
+                <!-- </div> -->
+                <div class="project-card" data-category="app">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" alt="Project 3">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Task Management App</h3>
+                        <p>Cross-platform mobile app for task management with real-time sync, notifications, and team collaboration.</p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                            <span>Redux</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="data:image/jpeg;base64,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" alt="Project 4">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Virtual classroom</h3>
+                        <p>Online intrective classroom for studens and teachers helps in study and assignment.</p>
+                        <div class="project-tech">
+                            <span>Next.js</span>
+                            <span>D3.js</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <!-- <section id="achievements" class="achievements">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Achievements</span>
+                <h2 class="section-title">Milestones & Awards</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>1st Place</h3>
+                    <p>Hackathon 2024 - Built an AI-powered solution in 24 hours</p>
+                    <span class="achievement-date">March 2024</span>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>CodeChef 4★</h3>
+                    <p>Achieved 4-star rating on CodeChef competitive programming</p>
+                    <span class="achievement-date">December 2023</span>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>LeetCode Knight</h3>
+                    <p>Top 5% globally with 500+ problems solved</p>
+                    <span class="achievement-date">Ongoing</span>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Dean's List</h3>
+                    <p>Awarded for academic excellence in 3 consecutive semesters</p>
+                    <span class="achievement-date">2023-2024</span>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>GSOC Contributor</h3>
+                    <p>Selected as Google Summer of Code contributor</p>
+                    <span class="achievement-date">Summer 2024</span>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>500+ Commits</h3>
+                    <p>Active open-source contributor with impactful contributions</p>
+                    <span class="achievement-date">Ongoing</span>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Certifications</span>
+                <h2 class="section-title">Professional Certifications</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="certs-grid">
+                <div class="cert-card">
+                    <div class="cert-header">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=100&h=100&fit=crop" alt="AWS" class="cert-logo">
+                        <div class="cert-badge"><i class="fas fa-check-circle"></i></div>
+                    </div>
+                    <h3>AWS Certified Solutions Architect</h3>
+                    <p>Amazon Web Services</p>
+                    <div class="cert-meta">
+                        <span><i class="far fa-calendar"></i> Issued: Jan 2024</span>
+                        <span><i class="far fa-clock"></i> Valid: 3 Years</span>
+                    </div>
+                    <a href="#" class="cert-link">View Credential <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-header">
+                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=100&h=100&fit=crop" alt="Google" class="cert-logo">
+                        <div class="cert-badge"><i class="fas fa-check-circle"></i></div>
+                    </div>
+                    <h3>Google Cloud Professional</h3>
+                    <p>Google Cloud Platform</p>
+                    <div class="cert-meta">
+                        <span><i class="far fa-calendar"></i> Issued: Nov 2023</span>
+                        <span><i class="far fa-clock"></i> Valid: 2 Years</span>
+                    </div>
+                    <a href="#" class="cert-link">View Credential <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-header">
+                        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=100&h=100&fit=crop" alt="Meta" class="cert-logo">
+                        <div class="cert-badge"><i class="fas fa-check-circle"></i></div>
+                    </div>
+                    <h3>Meta Frontend Developer</h3>
+                    <p>Meta (Facebook)</p>
+                    <div class="cert-meta">
+                        <span><i class="far fa-calendar"></i> Issued: Aug 2023</span>
+                        <span><i class="far fa-clock"></i> No Expiry</span>
+                    </div>
+                    <a href="#" class="cert-link">View Credential <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-header">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=100&h=100&fit=crop" alt="IBM" class="cert-logo">
+                        <div class="cert-badge"><i class="fas fa-check-circle"></i></div>
+                    </div>
+                    <h3>Data Science Professional</h3>
+                    <p>IBM</p>
+                    <div class="cert-meta">
+                        <span><i class="far fa-calendar"></i> Issued: May 2023</span>
+                        <span><i class="far fa-clock"></i> No Expiry</span>
+                    </div>
+                    <a href="#" class="cert-link">View Credential <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Let's Connect</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Have a project in mind?</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>shani3676kumar@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 9341024549</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>GAYA, India</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="#" class="social-btn"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Your Name</label>
+                        <span class="form-line"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Your Email</label>
+                        <span class="form-line"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" required>
+                        <label for="subject">Subject</label>
+                        <span class="form-line"></span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                        <span class="form-line"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-bracket">&lt;</span>YN<span class="logo-bracket">/&gt;</span>
+                    </a>
+                    <p>Building the future, one line of code at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Made with <i class="fas fa-heart"></i> by Your Name</p>
+                <p> 2024 All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
